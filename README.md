@@ -1,33 +1,47 @@
-# Bara’a Ali Baker | Portfolio
+<p align="center">
+  <img src="public/assets/portrait.webp" width="132" alt="Illustrated portrait of Bara’a Ali Baker">
+</p>
+<h1 align="center">براءة علي بكر · Bara’a Ali Baker</h1>
+<p align="center">Software Engineer &amp; UI/UX Designer</p>
+<p align="center"><a href="https://barraali2023.github.io/"><strong>زيارة الموقع · View portfolio</strong></a> &nbsp; · &nbsp; <a href="https://barraali2023.github.io/#contact">تواصل معي · Contact</a></p>
 
-React + TypeScript + Vite. Arabic (RTL) by default, English (LTR), system-following light/dark theme, responsive desktop/mobile, case study pages, interactive gallery and illustrative price cart. No backend or database is required.
+<div dir="rtl">
+
+## أعمال مختارة
+
+أبدأ بفهم المشكلة، ثم أحوّل احتياجات المستخدمين إلى مسارات واضحة وواجهات تفاعلية. في كل دراسة حالة أشرح دوري في الفريق والقرارات التي اتخذناها أثناء تطوير المشروع.
+
+- [كوتش لينك](https://barraali2023.github.io/#project/coachlink) — كيف يتابع المدرب تقدّم لاعبيه على مدار أشهر حين تتوزع ملاحظاته بين الورق وواتساب؟ أعددت وثيقة المتطلبات وحالات الاستخدام، وصممت الواجهات في Figma، وشاركت في تطويرها وتولّيت ربطها بالخادم.
+- [سعّرها](https://barraali2023.github.io/#project/saerha) — منصة تتيح للمتسوّقين في حمص مقارنة الأسعار ومعرفة مصدر كل سعر وتاريخ تحديثه. تولّيت تحليل المتطلبات وحالات الاستخدام، وطوّرت معظم الواجهات وشاركت في ربطها بالخادم.
+- [بلندر](https://barraali2023.github.io/#projects) — مشهد سيارة من مشروع جامعي جماعي وتجربة تحويله إلى إعلان قصير.
+
+</div>
+
+## Selected work
+
+| [CoachLink](https://barraali2023.github.io/#project/coachlink) | [S3ERHA](https://barraali2023.github.io/#project/saerha) |
+| --- | --- |
+| [![CoachLink preview](public/assets/coachlink/cover.webp)](https://barraali2023.github.io/#project/coachlink) | [![S3ERHA preview](public/assets/saerha/cover.webp)](https://barraali2023.github.io/#project/saerha) |
+| Coaches needed a way to follow progress over months of training. I wrote the requirements and use cases, designed the Figma prototype, contributed to the frontend and handled API integration. | Shoppers in Homs can compare prices and check who reported each one and when. I analyzed requirements and use cases, built most interfaces and helped integrate the API. |
+| [Frontend repository](https://github.com/barraali2023/CoachLink-Frontend) | [Frontend repository](https://github.com/barraali2023/sa3erha) |
+
+[Blender showcase](https://barraali2023.github.io/#projects) · Compare our original university car animation with a short concept ad.
+
+## About this site
+
+Built with React, TypeScript and Vite. The site opens in Arabic, supports English and follows the visitor’s light or dark theme. The CV download follows the selected language. Formspree handles contact messages. The price simulator uses sample data.
 
 ## Run locally
-Install Node.js 22+ (a supported Node version), extract the archive, open its `baraa-portfolio` folder in VS Code, and use PowerShell in that folder:
 
-```powershell
+Use Node.js 22 and npm from the repository root.
+
+```sh
 npm ci
 npm run dev
 ```
 
-Open the Local address printed by Vite. To produce the production build:
+Edit bilingual content in `src/content.ts` and media in `public/assets/`. If you fork the site, replace the personal assets and set your own Formspree ID in `src/contact-settings.ts`.
 
-```powershell
-npm run build
-npm run preview
-```
+## Publish updates
 
-The `dist` folder is the static deployment output. Hash navigation and relative assets allow deployment beneath a repository subpath (e.g. GitHub Pages). It must be served by HTTP/HTTPS; do not double-click dist/index.html. The separately supplied Baraa-Portfolio-Preview-v4.html is a self-contained offline preview you can double-click.
-
-## Edit content and media
-- `src/content.ts` contains all bilingual profile, project details and skills.
-- `src/main.tsx` contains React components and interactions.
-- `src/style.css` controls colors, typography, mobile breakpoints and light/dark themes.
-- `public/assets/` contains project screenshots, videos, portrait, CV and fonts.
-- Case study imagery includes genuine project recordings and the original design documentation; the manual training-note excerpts omit identifying names and dates.
-- Contact uses `@formspree/react` and the public form ID in `src/contact-settings.ts`. The recipient is controlled by your Formspree dashboard. Set the two social URLs when ready. Never include secrets.
-- Run `npm run dev` and test from localhost with an internet connection. Use an email address you control, check the Formspree inbox, then verify the notification and Reply-To in Gmail. Rebuild after editing settings.
-- The S3ERHA simulator uses sample single-currency prices and is separate from the original application APIs.
-
-## Before publishing
-The CV download follows the selected language (AR or EN). Both PDFs contain personal contact details. Review media for third-party asset permissions (particularly the original Blender project and its derivative), consent, personal information, and any visible demo account details before public hosting. The repository code and original assets remain separate from CoachLink and S3ERHA.
+Run `npm run build` and check the result with `npm run preview`. GitHub Pages serves `/docs` on `main`. Replace the contents of `docs/` with the contents of `dist/` after each build, then commit and push the updated source and published files.
